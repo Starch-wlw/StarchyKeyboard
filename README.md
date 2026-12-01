@@ -58,12 +58,6 @@ Enable **USB Debugging** in Developer Options on your phone, connect via USB, an
 
 Requires JDK 17, Android SDK (Platform 34, Build-Tools 34.0.0), and Gradle 8.5:
 
-```powershell
-$env:JAVA_HOME = "C:\Users\Pongo\.jdks\jdk-17.0.21.1+2"
-$env:ANDROID_HOME = "C:\Users\Pongo\AppData\Local\Android\Sdk"
-& "$env:USERPROFILE\.gradle\wrapper\dists\gradle-8.5-bin\5t9huq95ubn472n8rpzujfbqh\gradle-8.5\bin\gradle.bat" assembleDebug
-```
-
 Output APK:
 `app\build\outputs\apk\debug\app-debug.apk`
 "# StarchyKeyboard" 
