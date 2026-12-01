@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_panel_card.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_panel_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_chip.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_key.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_key.xml"
+    },
+    {
+        "merged": "com.geminikey.ime.app-debug-4:/layout_keyboard_view.xml.flat",
+        "source": "com.geminikey.ime.app-main-6:/layout/keyboard_view.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_prompt_box.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_prompt_box.xml"
+    },
+    {
+        "merged": "com.geminikey.ime.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.geminikey.ime.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\layout_screen_crop_overlay.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\layout\\screen_crop_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_key_fn.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_key_fn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable-nodpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable-nodpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\layout_keyboard_view.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\layout\\keyboard_view.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\layout_activity_image_crop.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\layout\\activity_image_crop.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\xml_accessibility_service_config.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\xml\\accessibility_service_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_ai_toggle_off.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_ai_toggle_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_input_field.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\layout_activity_quick_keyboard.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\layout\\activity_quick_keyboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_key_shift_active.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_key_shift_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_ai_toggle_on.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_ai_toggle_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_key_action.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_key_action.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_chip_primary.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_chip_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\xml_method.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\xml\\method.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-debug-4:\\drawable_bg_chip_danger.xml.flat",
+        "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-main-6:\\drawable\\bg_chip_danger.xml"
+    }
+]

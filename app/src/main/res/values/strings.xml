@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StarchyCheat</string>
+    <string name="ime_name">StarchyCheat Keyboard</string>
+    <string name="subtype_en_us">English (US)</string>
+
+    <string name="ai_toggle_off">Ask AI</string>
+    <string name="ai_toggle_on">AI ON</string>
+    <string name="ai_prompt_hint">Type a question for Gemini…</string>
+    <string name="ai_use_text">📋 Use text</string>
+    <string name="ai_ask">Ask</string>
+    <string name="ai_stop">Stop</string>
+    <string name="ai_insert">Insert</string>
+    <string name="ai_replace">Replace</string>
+    <string name="ai_copy">Copy</string>
+    <string name="ai_new">New</string>
+    <string name="ai_open_settings">Open Settings</string>
+    <string name="ai_status_ready">Ready</string>
+    <string name="ai_status_thinking">Thinking…</string>
+    <string name="ai_status_streaming">Streaming…</string>
+    <string name="ai_status_copied">Copied to clipboard!</string>
+    <string name="ai_missing_key_msg">No Gemini API key is configured yet. Tap Open Settings below to paste your API key.</string>
+
+    <string name="settings_subtitle">Built-in AI assistant keyboard powered by Gemini</string>
+    <string name="setup_title">Keyboard Setup</string>
+    <string name="btn_enable_ime">1. Enable StarchyCheat</string>
+    <string name="btn_switch_ime">2. Switch Keyboard</string>
+    <string name="api_card_title">Gemini API Settings</string>
+    <string name="api_key_hint">Paste your Gemini API key</string>
+    <string name="api_key_note">Get a free API key at aistudio.google.com/apikey</string>
+    <string name="model_section_title">Model</string>
+    <string name="model_flash_lite_label">Gemini 3.5 Flash-Lite (Fastest — Recommended)</string>
+    <string name="model_hydrogen_label">Gemini 4 Hydrogen (Smart &amp; Balanced)</string>
+    <string name="model_argon_label">Gemini 4 Argon (Stronger Reasoning)</string>
+    <string name="model_openrouter_label">OpenRouter (uses the model ID below)</string>
+    <string name="model_custom_label">Custom model ID</string>
+    <string name="custom_model_hint">e.g. gemini-3.5-flash-lite</string>
+    <string name="system_prompt_title">System Prompt</string>
+    <string name="keep_context_label">Remember follow-up questions in keyboard</string>
+    <string name="auto_close_label">Turn off AI mode after Insert or Replace</string>
+    <string name="auto_answer_crop_label">Auto-answer right after highlighting an image</string>
+    <string name="auto_fallback_label">Auto-switch model when a limit is hit</string>
+    <string name="haptic_label">Vibrate on key press</string>
+    <string name="openrouter_card_title">OpenRouter Fallback (optional)</string>
+    <string name="openrouter_key_hint">Paste your OpenRouter API key (sk-or-…)</string>
+    <string name="openrouter_model_hint">Model ID, e.g. openrouter/auto</string>
+    <string name="openrouter_note">Used automatically when Gemini runs out (if Auto-switch is on), or pick OpenRouter as your main model. Get a key at openrouter.ai/keys. Use a vision-capable model for image questions.</string>
+    <string name="btn_save">Save Settings</string>
+    <string name="btn_test_key">Test API Key</string>
+    <string name="sandbox_title">Try It Right Now</string>
+    <string name="sandbox_hint">Tap here to open StarchyCheat, then tap Ask AI to try it!</string>
+
+    <string name="clip_toggle_label">📋</string>
+    <string name="clip_empty_message">No saved clips yet.\nCopy text anywhere while StarchyCheat is active to view and read long text here.</string>
+    <string name="clip_keys_btn">⌨ Keys</string>
+    <string name="clip_clear_btn">Clear</string>
+    <string name="clip_back_btn">← Back</string>
+
+    <string name="volume_card_title">Volume Down Keyboard Toggle</string>
+    <string name="volume_card_note">Pop up or hide StarchyCheat directly over any screen using Volume Down — without opening the app. Enable StarchyCheat Volume Trigger in Accessibility (on Android 13+, tap App Info → ⋮ → Allow restricted settings first, or install via USB adb).</string>
+    <string name="btn_enable_volume_service">Enable Volume Trigger</string>
+    <string name="btn_app_info_restricted">App Info (Android 13+)</string>
+    <string name="accessibility_service_label">StarchyCheat Volume Trigger</string>
+    <string name="accessibility_service_description">Listens for the Volume Down button to show or hide the StarchyCheat floating keyboard, and captures the screen only when you tap 📷 to highlight image text. Does not read window content.</string>
+    <string name="overlay_scratch_hint">Type here, copy, or tap Ask AI…</string>
+    <string name="image_scan_label">📷</string>
+    <string name="crop_drag_hint">Drag over a question to auto-answer</string>
+    <string name="btn_highlight_photo">Highlight Text in Photo (Gallery)</string>
+    <string name="volume_mode_long">Long-press Volume Down (~0.4s) — Recommended</string>
+    <string name="volume_mode_double">Double-press Volume Down</string>
+    <string name="volume_mode_single">Single-press Volume Down</string>
+    <string name="volume_mode_off">Off</string>
+
+    <string name="one_hand_card_title">One-Hand Mode</string>
+    <string name="one_hand_left">Left-handed (Default)</string>
+    <string name="one_hand_right">Right-handed</string>
+    <string name="one_hand_off">Full-width</string>
+</resources>

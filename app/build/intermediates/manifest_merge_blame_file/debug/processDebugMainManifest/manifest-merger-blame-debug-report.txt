@@ -1,0 +1,109 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.geminikey.ime"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:4:22-64
+12
+13    <application
+13-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:6:5-54:19
+14        android:allowBackup="false"
+14-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:7:9-36
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:icon="@mipmap/ic_launcher"
+17-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:8:9-43
+18        android:label="@string/app_name"
+18-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:10:9-41
+19        android:roundIcon="@mipmap/ic_launcher"
+19-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:9:9-48
+20        android:theme="@style/Theme.GeminiKey" >
+20-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:11:9-47
+21        <activity
+21-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:13:9-21:20
+22            android:name="com.geminikey.ime.MainActivity"
+22-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:14:13-41
+23            android:exported="true"
+23-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:15:13-36
+24            android:windowSoftInputMode="adjustResize" >
+24-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:16:13-55
+25            <intent-filter>
+25-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:17:13-20:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:18:17-69
+26-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:18:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:19:17-77
+28-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:19:27-74
+29            </intent-filter>
+30        </activity>
+31        <activity
+31-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:23:9-27:58
+32            android:name="com.geminikey.ime.ImageCropActivity"
+32-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:24:13-46
+33            android:exported="false"
+33-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:25:13-37
+34            android:theme="@style/Theme.GeminiKey"
+34-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:26:13-51
+35            android:windowSoftInputMode="adjustResize" />
+35-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:27:13-55
+36
+37        <service
+37-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:29:9-40:19
+38            android:name="com.geminikey.ime.GeminiKeyboardService"
+38-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:30:13-50
+39            android:exported="true"
+39-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:33:13-36
+40            android:label="@string/ime_name"
+40-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:31:13-45
+41            android:permission="android.permission.BIND_INPUT_METHOD" >
+41-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:32:13-70
+42            <intent-filter>
+42-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:34:13-36:29
+43                <action android:name="android.view.InputMethod" />
+43-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:35:17-67
+43-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:35:25-64
+44            </intent-filter>
+45
+46            <meta-data
+46-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:37:13-39:50
+47                android:name="android.view.im"
+47-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:38:17-47
+48                android:resource="@xml/method" />
+48-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:39:17-47
+49        </service>
+50        <service
+50-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:42:9-53:19
+51            android:name="com.geminikey.ime.VolumeTriggerService"
+51-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:43:13-49
+52            android:exported="true"
+52-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:46:13-36
+53            android:label="@string/accessibility_service_label"
+53-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:44:13-64
+54            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+54-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:45:13-79
+55            <intent-filter>
+55-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:47:13-49:29
+56                <action android:name="android.accessibilityservice.AccessibilityService" />
+56-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:48:17-92
+56-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:48:25-89
+57            </intent-filter>
+58
+59            <meta-data
+59-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:50:13-52:72
+60                android:name="android.accessibilityservice"
+60-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:51:17-60
+61                android:resource="@xml/accessibility_service_config" />
+61-->C:\Users\Pongo\.gemini\antigravity\scratch\GeminiKey\app\src\main\AndroidManifest.xml:52:17-69
+62        </service>
+63    </application>
+64
+65</manifest>

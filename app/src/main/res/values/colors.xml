@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_bg">#F6F6F6</color>
+    <color name="kb_bg">#EAEAEA</color>
+    <color name="key_bg">#FFFFFF</color>
+    <color name="key_bg_pressed">#DCDCDC</color>
+    <color name="key_fn_bg">#DDDDDD</color>
+    <color name="key_fn_bg_pressed">#CCCCCC</color>
+    <color name="chip_bg">#EFEFEF</color>
+    <color name="chip_bg_pressed">#DFDFDF</color>
+    <color name="ai_accent">#4A4A4A</color>
+    <color name="ai_accent_pressed">#333333</color>
+    <color name="ai_glow_bg">#E4E4E4</color>
+    <color name="ai_border">#555555</color>
+    <color name="panel_bg">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="stroke_subtle">#D4D4D4</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    <color name="text_error">#C62828</color>
+    <color name="text_success">#2E7D32</color>
+    <color name="danger_bg">#FFEBEE</color>
+    <color name="danger_bg_pressed">#FFCDD2</color>
+    <color name="danger_border">#D32F2F</color>
+    <color name="text_danger">#B71C1C</color>
+</resources>

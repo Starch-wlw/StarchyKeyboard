@@ -1,0 +1,49 @@
+{
+    "logs": [
+        {
+            "outputFile": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\com.geminikey.ime.app-mergeDebugResources-2:\\values-v27\\values-v27.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\app\\src\\main\\res\\values-v27\\themes.xml",
+                    "from": {
+                        "startLines": "-1,13",
+                        "startColumns": "-1,4",
+                        "startOffsets": "-1,697",
+                        "endLines": "-1,26",
+                        "endColumns": "-1,12",
+                        "endOffsets": "-1,1614"
+                    },
+                    "to": {
+                        "startLines": "2,12",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,696",
+                        "endLines": "11,25",
+                        "endColumns": "12,12",
+                        "endOffsets": "691,1613"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.geminikey.ime.app-mergeDebugResources-2:/values-v27/values-v27.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Pongo\\.gemini\\antigravity\\scratch\\GeminiKey\\app\\src\\main\\res\\values-v27\\themes.xml",
+                    "from": {
+                        "startLines": "-1",
+                        "startColumns": "-1",
+                        "startOffsets": "-1"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "11",
+                        "endColumns": "12",
+                        "endOffsets": "691"
+                    }
+                }
+            ]
+        }
+    ]
+}
